@@ -129,6 +129,7 @@ export default function App() {
 
       <footer className="mt-24 text-center pb-12">
         <p className="text-text-muted text-xs opacity-50">© 2026 SECURACORE LABS // INTEGRITY & PRIVACY FIRST</p>
+        <p className="text-text-muted text-xs opacity-50 mt-1">Developed by 251230034 (Francis Adegbe, Nile University of Nigeria)</p>
       </footer>
     </div>
   );

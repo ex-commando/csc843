@@ -2,7 +2,7 @@
 
 SecuraCore is a high-fidelity React application designed to demonstrate three fundamental pillars of computer and information security: **Authentication**, **Access Control**, and **Non-Repudiation**.
 
-## 🚀 Getting Started
+##  Getting Started
 
 1. **Install Dependencies**:
    ```bash
@@ -19,7 +19,7 @@ SecuraCore is a high-fidelity React application designed to demonstrate three fu
 
 ---
 
-## 🔐 Core Security Concepts
+##  Core Security Concepts
 
 ### 1. Authentication (Identity)
 Authentication is the process of verifying who a user is. 
@@ -43,17 +43,17 @@ Non-repudiation ensures that a user cannot deny having performed an action. This
 
 ---
 
-## 🛠 Tech Stack
+##  Tech Stack
 - **Frontend**: React.js (Vite)
 - **Styling**: Vanilla CSS with Glassmorphism & High-Contrast Dark Mode.
 - **Animations**: Framer Motion for smooth state transitions.
 - **Icons**: Lucide-React for professional security imagery.
 
-## 🛡 Security Score Logic
+##  Security Score Logic
 The dashboard features a "Security Score." In a production environment, this would be determined by:
 1. Frequency of unauthorized access attempts.
 2. Integrity check of the audit logs.
 3. Patch level of the underlying systems.
 
 ---
-*Created by Antigravity for Education & Security Awareness.*
+*Created by Francis Adegbe 251230034 (M.sc Computer science, Nile University of Nigeria) for Education & Security Awareness.*
